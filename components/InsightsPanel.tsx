@@ -115,7 +115,7 @@ const filteredInsights =
         {filteredInsights.map((i) => (
           <tr
             key={i.id}
-            className={`${getRowColor(i.lead_temp)} odd:bg-gray-50 hover:bg-blue-50 transition`}
+            className={`${getRowColor(i.lead_temp ?? "")} odd:bg-gray-50 hover:bg-blue-50 transition`}
           >
             <td className="px-3 py-2 border">{i.nombre}</td>
             <td className="px-3 py-2 border">{i.edad}</td>
